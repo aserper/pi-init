@@ -1,5 +1,5 @@
 {
-  "name": "pi-agents-md-generator",
+  "name": "pi-init",
   "version": "1.0.0",
   "description": "A pi extension that generates AGENTS.md files according to the agents.md specification",
   "keywords": [
@@ -13,12 +13,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/pi-agents-md-generator.git"
+    "url": "git+https://github.com/aserper/pi-init.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/pi-agents-md-generator/issues"
+    "url": "https://github.com/aserper/pi-init/issues"
   },
-  "homepage": "https://github.com/yourusername/pi-agents-md-generator#readme",
+  "homepage": "https://github.com/aserper/pi-init#readme",
   "pi": {
     "extensions": [
       "./agents-md-generator.ts"

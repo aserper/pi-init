@@ -1,4 +1,4 @@
-# pi-agents-md-generator
+# pi-init
 
 A [pi](https://pi.dev) extension that generates [AGENTS.md](https://agents.md) files according to the official specification.
 
@@ -27,7 +27,7 @@ Learn more at [agents.md](https://agents.md).
 ### Method 1: Install from npm (recommended)
 
 ```bash
-pi install npm:pi-agents-md-generator
+pi install npm:pi-init
 ```
 
 Then run `/reload` or restart pi.
@@ -35,7 +35,7 @@ Then run `/reload` or restart pi.
 ### Method 2: Install from git
 
 ```bash
-pi install git:github.com/yourusername/pi-agents-md-generator
+pi install git:github.com/aserper/pi-init
 ```
 
 ### Method 3: Manual installation
