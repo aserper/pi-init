@@ -36,9 +36,12 @@ interface GeneratorOptions {
 }
 
 export default function agentsMdGeneratorExtension(pi: ExtensionAPI) {
-  // Register the /agents-md command
-  pi.registerCommand("agents-md", {
+  // Register the /init command
+  pi.registerCommand("init", {
     description: "Generate AGENTS.md file for the project (use --dry-run to preview, --force to overwrite)",
+    longDescription: "Scans the project structure and generates an AGENTS.md file according to the agents.md specification.",
+    usage: "/init [--dry-run] [--force]",
+    examples: ["/init", "/init --dry-run", "/init --force"],
     handler: async (args, ctx) => {
       const options: GeneratorOptions = {
         dryRun: args.includes("--dry-run"),
@@ -143,7 +146,7 @@ export default function agentsMdGeneratorExtension(pi: ExtensionAPI) {
 
   // Notify on startup that extension is loaded
   pi.on("session_start", async (_event, ctx) => {
-    ctx.ui.notify("AGENTS.md Generator extension loaded. Use /agents-md or the generate_agents_md tool.", "info");
+    ctx.ui.notify("AGENTS.md Generator extension loaded. Use /init to generate AGENTS.md", "info");
   });
 }
 

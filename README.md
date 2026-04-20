@@ -30,6 +30,8 @@ Learn more at [agents.md](https://agents.md).
 pi install npm:pi-agents-md-generator
 ```
 
+Then run `/reload` or restart pi.
+
 ### Method 2: Install from git
 
 ```bash
@@ -49,9 +51,9 @@ pi install git:github.com/yourusername/pi-agents-md-generator
 ### Using the slash command
 
 ```
-/agents-md           # Generate AGENTS.md
-/agents-md --dry-run # Preview without writing
-/agents-md --force   # Overwrite existing file
+/init           # Generate AGENTS.md
+/init --dry-run # Preview without writing
+/init --force   # Overwrite existing file
 ```
 
 ### Using the tool
