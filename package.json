@@ -1,0 +1,33 @@
+{
+  "name": "pi-agents-md-generator",
+  "version": "1.0.0",
+  "description": "A pi extension that generates AGENTS.md files according to the agents.md specification",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "agents-md",
+    "ai-coding-agent",
+    "project-context"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/pi-agents-md-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pi-agents-md-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/pi-agents-md-generator#readme",
+  "pi": {
+    "extensions": [
+      "./agents-md-generator.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
